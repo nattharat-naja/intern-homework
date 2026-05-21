@@ -1,0 +1,101 @@
+:host {
+  padding: 24px;
+  flex: 1;
+}
+
+h1 {
+  font-size: 24px;
+  color: var(--secondary);
+}
+
+h2 {
+  font-size: 20px;
+}
+
+p {
+  vertical-align: middle;
+}
+
+b {
+  vertical-align: bottom;
+  transform: translateY(1px);
+  display: inline-block;
+}
+
+.header {
+  padding-left: 16px;
+  margin-bottom: 16px;
+}
+
+.greeting {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.flex {
+  display: flex;
+  position: relative;
+
+  &-column {
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+  }
+
+  &-row {
+    flex-direction: row;
+    gap: 12px;
+    align-items: center;
+  }
+}
+
+.gap {
+  &-12 {
+    gap: 12px;
+  }
+
+  &-24 {
+    gap: 24px;
+  }
+}
+
+.barrier {
+  height: 48px;
+  margin: 8px;
+  width: 3px;
+  background-color: #c2c2c2;
+  opacity: 0.25;
+}
+
+form {
+  flex: 1;
+}
+
+.wrapper {
+  padding: 12px;
+  background-color: white;
+  border-radius: 16px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+
+  img {
+    margin-right: 12px;
+    flex-shrink: 0;
+  }
+
+  input {
+    outline: none;
+    border: none;
+    flex: 1;
+  }
+}
+
+.pagination {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translate(-50% -50%);
+}

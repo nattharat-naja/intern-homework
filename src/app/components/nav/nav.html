@@ -1,0 +1,25 @@
+<p class="app-name">YOURLOGO</p>
+<div>
+  @for (link of linkInfoSec1; track $index) {
+    <a
+      [routerLink]="link.url"
+      class="link-container"
+      [class.active]="currentUrl() === '/' + link.url"
+    >
+      <img class="logo" [src]="link.icon" [alt]="link.label" />
+      <p>{{ link.label }}</p>
+    </a>
+  }
+  <div>&nbsp;</div>
+  <div>&nbsp;</div>
+  @for (link of linkInfoSec2; track $index) {
+    <a
+      [routerLink]="link.url"
+      class="link-container"
+      [class.active]="currentUrl() === '/' + link.url"
+    >
+      <img class="logo" [src]="link.icon" [alt]="link.label" />
+      <p>{{ link.label }}</p>
+    </a>
+  }
+</div>

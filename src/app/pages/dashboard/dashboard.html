@@ -1,0 +1,35 @@
+<div class="header">
+  <div class="greeting">
+    <div class="flex flex-column">
+      <h2>Hello, Lekan</h2>
+      <span class="light">Have a nice day</span>
+    </div>
+    <div class="flex flex-row gap-12">
+      <img class="logo" src="ring-icon.png" alt="notification-icon" />
+      <div class="barrier">&nbsp;</div>
+      <img class="logo rounded large" src="logo.png" alt="logo" />
+      <div>
+        <div class="flex flex-column">
+          <p>Lekan Okeowo</p>
+          <span class="mini">Admin</span>
+        </div>
+      </div>
+      <img class="logo" src="arrow-down-icon.png" alt="drop-down-icon" />
+    </div>
+  </div>
+  <h1>Users Dashboard</h1>
+</div>
+<div class="flex flex-row gap-24">
+  <form>
+    <div class="wrapper">
+      <img class="logo mini" src="search-icon.png" alt="search-icon" />
+      <input type="text" placeholder="Search" />
+    </div>
+  </form>
+  <button (click)="openPopup()" class="btn btn-main">Add user <b>+</b><img /></button>
+  <p>Sort by <img class="logo mini" src="arrow-down-icon.png" alt="drop-down-icon" /></p>
+  <p>Saved search <img class="logo mini" src="arrow-down-icon.png" alt="drop-down-icon" /></p>
+  <img class="logo small" src="filter-icon.png" alt="filter-icon" />
+</div>
+<app-user-list></app-user-list>
+<app-pagination class="pagination"></app-pagination>

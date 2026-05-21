@@ -1,0 +1,92 @@
+:host {
+  border-radius: 16px;
+  width: 100%;
+  background-color: white;
+  display: block;
+  margin-top: 24px;
+}
+
+h2 {
+  font-size: 17px;
+  padding: 20px;
+}
+
+thead {
+  display: table;
+  width: 100%;
+}
+
+tbody {
+  display: block;
+  max-height: 300px;
+  overflow-y: auto;
+  width: 100%;
+  -ms-overflow-style: none;
+
+  tr {
+    width: 100%;
+    display: table;
+  }
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 20px;
+}
+
+th {
+  background-color: var(--light-gray);
+  color: var(--text-light);
+  text-align: start;
+}
+
+td {
+  font-size: 12px;
+}
+
+.td-name {
+  margin-left: 24px;
+  min-width: 150px;
+}
+
+tr + tr {
+  position: relative;
+
+  &::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 95%;
+    height: 1.5px;
+    transform: translateX(-50%);
+    background-color: var(--light-gray);
+  }
+}
+
+.t {
+  &-name {
+    width: 30%;
+  }
+  &-badge {
+    width: 20%;
+  }
+  &-create-at {
+    width: 15%;
+  }
+  &-role {
+    width: 25%;
+  }
+  &-action {
+    width: 10%;
+  }
+}

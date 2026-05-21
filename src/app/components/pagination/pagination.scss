@@ -1,0 +1,23 @@
+:host {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    justify-content: center;
+}
+
+.page-block {
+    border-bottom: 1px solid var(--text-light);
+}
+
+.arrow-down-solid {
+    width: 0;
+    height: 0;
+    display: inline;
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-top: 6px solid var(--text-light);
+    background-color: transparent;
+    position: relative;
+    bottom: -12px;
+    margin: 0 12px;
+}

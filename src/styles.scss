@@ -1,1 +1,103 @@
 /* You can add global styles to this file, and also import other style files */
+:root {
+  --primary: #4a85f6;
+  --secondary: #0095ff;
+  --light-gray: #eff4fa;
+
+  --text-light: #8f9bb3;
+  --text-dark: #222b45;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f5f5f5;
+  color: var(--text-dark);
+  font-family: 'Open Sans', sans-serif;
+}
+
+span {
+  font-size: 14px;
+  font-weight: 400;
+
+  &.light {
+    color: var(--text-light);
+  }
+
+  &.mini {
+    font-size: 12px;
+  }
+}
+
+.btn {
+  outline: none;
+  cursor: pointer;
+  border: none;
+
+  &-main {
+    background-color: var(--primary);
+    color: white;
+    font-size: 17px;
+    text-align: center;
+    padding: 12px;
+    border-radius: 4px;
+    vertical-align: bottom;
+  }
+  &-alt {
+    border-radius: 8px;
+    font-size: 13px;
+    text-align: center;
+    padding: 4px 0;
+    text-align: center;
+    width: 111px;
+    &-blue {
+      color: white;
+      background-color: var(--secondary);
+    }
+    &-gray {
+      color: var(--text-light);
+      background-color: var(--light-gray);
+    }
+    &-transparent {
+      color: var(--text-light);
+      background-color: transparent;
+    }
+  }
+}
+
+.logo {
+  width: 24px;
+  height: 24px;
+  object-fit: cover;
+  object-position: center;
+  vertical-align: middle;
+  cursor: pointer;
+
+  &.large {
+    width: 45px;
+    height: 45px;
+  }
+
+  &.small {
+    width: 19px;
+    height: 19px;
+  }
+
+  &.mini {
+    width: 16px;
+    height: 16px;
+  }
+
+  &.tiny {
+    width: 8px;
+    height: 8px;
+  }
+
+  &.rounded {
+    border-radius: 50%;
+  }
+}

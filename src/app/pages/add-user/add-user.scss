@@ -1,0 +1,145 @@
+.container {
+  min-width: 1144px;
+  position: relative;
+}
+
+h2 {
+  font-size: 17px;
+  padding: 20px;
+}
+
+hr {
+  border-top: 1.5px solid var(--light-gray);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+  margin: 24px 16px;
+}
+
+.row-1 {
+  grid-column: span 6;
+}
+
+.row-2 {
+  grid-column: span 3;
+}
+
+.row-3 {
+  grid-column: span 2;
+}
+
+.summary {
+  padding-left: 12px;
+}
+
+.wrapper-input {
+  border: 2px solid var(--light-gray);
+  border-radius: 8px;
+  outline: none;
+  position: relative;
+  padding: 8px;
+  font-size: 13px;
+
+  label {
+    position: absolute;
+    top: 50%;
+    left: 8px;
+    transform: translateY(-50%);
+    z-index: -1;
+    transition: 0.3s;
+    background-color: white;
+  }
+
+  input:focus + label,
+  input:not(:placeholder-shown) + label {
+    top: 0;
+    z-index: 1;
+  }
+
+  input, select {
+    background-color: transparent;
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+  }
+
+  select {
+    cursor: pointer;
+  }
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  padding: 8px;
+  border-bottom: 2px solid var(--light-gray);
+}
+
+th,
+td {
+  padding: 20px;
+}
+
+th {
+  background-color: var(--light-gray);
+  color: var(--text-light);
+  text-align: center;
+}
+
+td {
+  font-size: 12px;
+}
+
+.td-name {
+  margin-left: 24px;
+  min-width: 150px;
+}
+
+tr + tr {
+  position: relative;
+
+  &::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 95%;
+    height: 1.5px;
+    transform: translateX(-50%);
+    background-color: var(--light-gray);
+  }
+}
+
+input[type='checkbox'] {
+  display: block;
+  margin: 0 auto;
+}
+
+.t {
+  &-permission {
+    text-align: start;
+    padding-left: 28px;
+    display: block;
+  }
+}
+
+.btn-container {
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.btn {
+  margin: 12px 0 12px 12px;
+}
+
+.closed-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}

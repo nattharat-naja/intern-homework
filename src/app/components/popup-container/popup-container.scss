@@ -1,0 +1,22 @@
+:host {
+  overflow: hidden;
+}
+
+.overlay {
+  background-color: rgba($color: #000000, $alpha: 0.3);
+  width: 100vw;
+  height: 100vh;
+  padding: 64px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.popup-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  border-radius: 8px;
+}

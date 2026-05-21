@@ -1,0 +1,43 @@
+:host {
+  color: var(--text-light);
+  display: block;
+  padding: 24px;
+  background-color: white;
+  width: 254px;
+  position: relative;
+  font-size: 16px;
+  height: 100vh;
+}
+
+.app-name {
+  color: var(--text-dark);
+  font-size: 20px;
+  font-weight: 700;
+  padding-bottom: 24px;
+}
+
+.link-container {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 0;
+  text-decoration: none;
+  color: var(--text-light);
+  cursor: pointer;
+  outline: none;
+  border: none;
+}
+
+.active {
+  color: var(--secondary);
+}
+
+.active::after {
+  content: '';
+  position: absolute;
+  height: 36px;
+  right: 0;
+  background-color: var(--secondary);
+  width: 4px;
+}

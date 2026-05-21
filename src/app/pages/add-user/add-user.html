@@ -1,0 +1,89 @@
+<div class="container">
+<h2>Add User</h2>
+<hr />
+<form>
+  <div class="grid">
+    <div class="wrapper-input row-1">
+      <input id="userId" type="text" placeholder=" " />
+      <label for="userId">User ID *</label>
+    </div>
+    <div class="wrapper-input row-2">
+      <input id="userId" type="text" placeholder=" " />
+      <label for="userId">First Name *</label>
+    </div>
+    <div class="wrapper-input row-2">
+      <input id="userId" type="text" placeholder=" " />
+      <label for="userId">Last Name *</label>
+    </div>
+    <div class="wrapper-input row-3">
+      <input id="userId" type="email" placeholder=" " />
+      <label for="userId">Email ID *</label>
+    </div>
+    <div class="wrapper-input row-3">
+      <input id="userId" type="tel" placeholder=" " />
+      <label for="userId">Mobile No</label>
+    </div>
+    <div class="wrapper-input row-3">
+      <select required>
+        <option value="" selected disabled hidden>Select Role Type   </option>
+        <option value="a">A</option>
+        <option value="b">B</option>
+      </select>
+    </div>
+    <div class="wrapper-input row-3">
+      <input id="userId" type="text" placeholder=" " />
+      <label for="userId">Username *</label>
+    </div>
+    <div class="wrapper-input row-3">
+      <input id="userId" type="text" placeholder=" " />
+      <label for="userId">Password *</label>
+    </div>
+    <div class="wrapper-input row-3">
+      <input id="userId" type="text" placeholder=" " />
+      <label for="userId">Confirm Password *</label>
+    </div>
+  </div>
+  <table>
+    <tr>
+      <th class="t-permission">Module Permission</th>
+      <th>&nbsp;</th>
+      <th>Read</th>
+      <th>Write</th>
+      <th>Delete</th>
+    </tr>
+    <tr>
+      <td class="t-permission">Super Admin</td>
+      <td>&nbsp;</td>
+      <td><input type="checkbox" /></td>
+      <td><input type="checkbox" /></td>
+      <td><input type="checkbox" /></td>
+    </tr>
+    <tr>
+      <td class="t-permission">Admin</td>
+      <td>&nbsp;</td>
+      <td><input type="checkbox" /></td>
+      <td><input type="checkbox" /></td>
+      <td><input type="checkbox" /></td>
+    </tr>
+    <tr>
+      <td class="t-permission">Employee</td>
+      <td>&nbsp;</td>
+      <td><input type="checkbox" /></td>
+      <td><input type="checkbox" /></td>
+      <td><input type="checkbox" /></td>
+    </tr>
+    <tr>
+      <td class="summary">Lorem Ipsum</td>
+      <td>&nbsp;</td>
+      <td><input type="checkbox" /></td>
+      <td><input type="checkbox" /></td>
+      <td><input type="checkbox" /></td>
+    </tr>
+  </table>
+  <div class="btn-container">
+    <button type="submit" class="btn btn-alt btn-alt-blue">Add User</button>
+    <button class="btn btn-alt btn-alt-transparent">Cancel</button>
+  </div>
+</form>
+<img (click)="close()" src="close-icon.png" alt="close-botton" class="logo closed-btn" />
+</div>
