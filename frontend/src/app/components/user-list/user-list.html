@@ -1,0 +1,49 @@
+<h2>List Users</h2>
+<table>
+  <thead>
+    <tr>
+      <th class="t-name">Name</th>
+      <th class="t-badge">&nbsp;</th>
+      <th class="t-create-at">Create Date</th>
+      <th class="t-role">Role</th>
+      <th class="t-action">Action</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (user of users(); track $index) {
+      <tr>
+        <td class="t-name">
+          <div class="td-name">
+            <p>
+              {{ user.username }}
+            </p>
+            <span class="mini light">
+              {{ user.email }}
+            </span>
+          </div>
+        </td>
+        <td class="t-badge">
+          <button
+            class="btn btn-alt"
+            >
+            <!-- [class]="user.badge.toLowerCase() === 'employee' ? 'btn-alt-gray' : 'btn-alt-blue'" -->
+            <!-- {{ user.badge }} -->
+          </button>
+        </td>
+        <td class="t-create-at">{{ user.createdDate | date: 'dd MMMM, yyyy' }}</td>
+        <td class="t-role">{{ user.role.roleName }}</td>
+        <td class="t-action">
+          <div>
+            <img
+              class="logo small"
+              style="margin-right: 24px"
+              src="edit-icon.png"
+              alt="edit-icon"
+            />
+            <img class="logo small" src="delete-icon.png" alt="delete-icon" />
+          </div>
+        </td>
+      </tr>
+    }
+  </tbody>
+</table>
