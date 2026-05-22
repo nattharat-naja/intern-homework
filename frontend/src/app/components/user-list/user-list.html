@@ -25,9 +25,9 @@
         <td class="t-badge">
           <button
             class="btn btn-alt"
+            [class]="getRandomBadge().toLowerCase() === 'employee' ? 'btn-alt-gray' : 'btn-alt-blue'"
             >
-            <!-- [class]="user.badge.toLowerCase() === 'employee' ? 'btn-alt-gray' : 'btn-alt-blue'" -->
-            <!-- {{ user.badge }} -->
+            {{ getRandomBadge() }}
           </button>
         </td>
         <td class="t-create-at">{{ user.createdDate | date: 'dd MMMM, yyyy' }}</td>

@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 import { User } from '../../services/user';
 import { DatePipe } from '@angular/common';
 import { toSignal } from '@angular/core/rxjs-interop';
@@ -12,4 +12,9 @@ import { toSignal } from '@angular/core/rxjs-interop';
 export class UserList {
   userService = inject(User);
   users = toSignal(this.userService.getUsers(), { initialValue: [] });
+  roles = ['Employee', 'Admin'];
+
+  getRandomBadge(): string {
+    return this.roles[Math.floor(Math.random() * this.roles.length)];
+  }
 }
